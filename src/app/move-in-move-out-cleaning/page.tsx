@@ -475,7 +475,7 @@ export default function MoveInMoveOutPage() {
               </p>
               <div className="mt-4 flex flex-col sm:flex-row gap-4">
                 <Link href="/booking" className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 inline-flex items-center">Book Move Cleaning <ArrowRight className="w-5 h-5 ml-2" /></Link>
-                <Link href="/free-custom-quote" className="border-2 border-blue-600 text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 inline-flex items-center">Get a Free Quote <Sparkles className="w-5 h-5 ml-2" /></Link>
+                <Link href="/custom-quote" className="border-2 border-blue-600 text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 inline-flex items-center">Get a Free Quote <Sparkles className="w-5 h-5 ml-2" /></Link>
               </div>
             </div>
 

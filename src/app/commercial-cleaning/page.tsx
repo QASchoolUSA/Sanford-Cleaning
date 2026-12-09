@@ -144,7 +144,7 @@ export default function CommercialCleaningPage() {
                 acceptedAnswer: {
                   '@type': 'Answer',
                   text:
-                    'Request a free custom quote at sanfordcleaning.com/free-custom-quote or call (321) 236-0618. We tailor pricing to your space size, traffic, and schedule.',
+                    'Request a free custom quote at sanfordcleaning.com/custom-quote or call (321) 236-0618. We tailor pricing to your space size, traffic, and schedule.',
                 },
               },
             ],
@@ -164,7 +164,7 @@ export default function CommercialCleaningPage() {
               <h1 data-cy="commercial-cleaning-title" className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Commercial Cleaning & Janitorial Services in Sanford, FL</h1>
               <p className="text-lg md:text-xl text-gray-700 leading-relaxed md:leading-loose">Commercial and janitorial cleaning for Sanford offices, medical spaces, and retail. We work after hours when you need us, follow a written scope, and can provide insurance docs on request.</p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <a href="/free-custom-quote" className="bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transform hover:scale-105 transition-all duration-200 shadow-lg inline-block text-center">Get Custom Quote</a>
+                <a href="/custom-quote" className="bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transform hover:scale-105 transition-all duration-200 shadow-lg inline-block text-center">Get Custom Quote</a>
               </div>
             </div>
             <div className="relative">

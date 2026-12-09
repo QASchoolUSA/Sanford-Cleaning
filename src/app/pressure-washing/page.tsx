@@ -116,7 +116,7 @@ export default function PressureWashingPage() {
                 Pressure washing and soft washing for Sanford homes — mold, mildew, algae, and stains off siding, driveways, patios, and gutters. We match pressure to the surface so vinyl and stucco are not damaged.
               </p>
               <div className="flex flex-wrap gap-3">
-                <Link href="/free-custom-quote" className="inline-flex items-center px-5 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors" data-cy="pressure-quote-button">
+                <Link href="/custom-quote" className="inline-flex items-center px-5 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors" data-cy="pressure-quote-button">
                   <Sparkles className="w-5 h-5 mr-2" />
                   Get a Free Quote
                 </Link>
@@ -239,7 +239,7 @@ export default function PressureWashingPage() {
               <li className="flex items-start"><CheckCircle className="w-4 h-4 text-green-600 mr-2 mt-0.5" /> Clear quotes and flexible scheduling</li>
             </ul>
             <div className="mt-4 flex flex-col sm:flex-row gap-3">
-              <Link href="/free-custom-quote" className="inline-flex items-center px-5 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">
+              <Link href="/custom-quote" className="inline-flex items-center px-5 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">
                 Get a Free Quote
                 <ArrowRight className="w-5 h-5 ml-2" />
               </Link>

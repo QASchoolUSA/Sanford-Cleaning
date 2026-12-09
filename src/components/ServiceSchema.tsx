@@ -40,6 +40,13 @@ export default function ServiceSchema({
             name: providerName,
             image: providerImage,
             priceRange: '$$',
+            address: {
+                '@type': 'PostalAddress',
+                addressLocality: 'Sanford',
+                addressRegion: 'FL',
+                postalCode: '32771',
+                addressCountry: 'US',
+            },
         },
         areaServed: {
             '@type': 'City',

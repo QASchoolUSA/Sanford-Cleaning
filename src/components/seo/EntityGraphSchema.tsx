@@ -122,7 +122,7 @@ export default function EntityGraphSchema({
   }
 
   const professionalService = {
-    '@type': 'ProfessionalService',
+    '@type': ['ProfessionalService', 'LocalBusiness'],
     '@id': PROFESSIONAL_SERVICE_ID,
     name: 'Sanford Cleaning',
     url: 'https://sanfordcleaning.com',

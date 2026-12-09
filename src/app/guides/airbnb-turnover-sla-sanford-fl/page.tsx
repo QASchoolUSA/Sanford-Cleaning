@@ -336,7 +336,7 @@ export default function Page() {
               <p className="mt-2 text-slate-700">
                 Yes. Property managers in Sanford, Lake Mary, Heathrow, and Longwood can share a rolling calendar for
                 stacked turnovers. Multi-unit pricing is quoted through a{' '}
-                <Link href="/free-custom-quote" className="text-blue-700 font-medium hover:underline">
+                <Link href="/custom-quote" className="text-blue-700 font-medium hover:underline">
                   custom quote
                 </Link>
                 .

@@ -421,7 +421,7 @@ export default function Page() {
               Book Online
             </Link>
             <Link
-              href="/free-custom-quote"
+              href="/custom-quote"
               className="inline-flex items-center justify-center px-8 py-3 text-base font-bold text-white border border-slate-600 rounded-lg hover:bg-slate-800 transition-colors"
             >
               Custom Quote
